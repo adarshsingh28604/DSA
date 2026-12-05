@@ -893,6 +893,7 @@ To improve problem-solving skills and strengthen DSA concepts through consistent
 ## Database
 |  |
 | ------- |
+| [0176-second-highest-salary](https://github.com/adarshsingh28604/DSA/tree/master/0176-second-highest-salary) |
 | [0183-customers-who-never-order](https://github.com/adarshsingh28604/DSA/tree/master/0183-customers-who-never-order) |
 | [0184-department-highest-salary](https://github.com/adarshsingh28604/DSA/tree/master/0184-department-highest-salary) |
 | [0197-rising-temperature](https://github.com/adarshsingh28604/DSA/tree/master/0197-rising-temperature) |
