@@ -133,6 +133,7 @@ To improve problem-solving skills and strengthen DSA concepts through consistent
 | [3731-find-missing-elements](https://github.com/adarshsingh28604/DSA/tree/master/3731-find-missing-elements) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/adarshsingh28604/DSA/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3838-weighted-word-mapping](https://github.com/adarshsingh28604/DSA/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/adarshsingh28604/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/adarshsingh28604/DSA/tree/master/3866-first-unique-even-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/adarshsingh28604/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/adarshsingh28604/DSA/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -188,6 +189,7 @@ To improve problem-solving skills and strengthen DSA concepts through consistent
 | [3498-reverse-degree-of-a-string](https://github.com/adarshsingh28604/DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/adarshsingh28604/DSA/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3838-weighted-word-mapping](https://github.com/adarshsingh28604/DSA/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/adarshsingh28604/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
@@ -265,6 +267,7 @@ To improve problem-solving skills and strengthen DSA concepts through consistent
 | [2389-longest-subsequence-with-limited-sum](https://github.com/adarshsingh28604/DSA/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [3536-maximum-product-of-two-digits](https://github.com/adarshsingh28604/DSA/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/adarshsingh28604/DSA/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/adarshsingh28604/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -483,6 +486,7 @@ To improve problem-solving skills and strengthen DSA concepts through consistent
 | [3718-smallest-missing-multiple-of-k](https://github.com/adarshsingh28604/DSA/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/adarshsingh28604/DSA/tree/master/3731-find-missing-elements) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/adarshsingh28604/DSA/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
+| [3842-toggle-light-bulbs](https://github.com/adarshsingh28604/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/adarshsingh28604/DSA/tree/master/3866-first-unique-even-element) |
 ## Divide and Conquer
 |  |
