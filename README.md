@@ -61,6 +61,7 @@ To improve problem-solving skills and strengthen DSA concepts through consistent
 | [0217-contains-duplicate](https://github.com/adarshsingh28604/DSA/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/adarshsingh28604/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/adarshsingh28604/DSA/tree/master/0228-summary-ranges) |
+| [0229-majority-element-ii](https://github.com/adarshsingh28604/DSA/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/adarshsingh28604/DSA/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/adarshsingh28604/DSA/tree/master/0260-single-number-iii) |
 | [0300-longest-increasing-subsequence](https://github.com/adarshsingh28604/DSA/tree/master/0300-longest-increasing-subsequence) |
@@ -243,6 +244,7 @@ To improve problem-solving skills and strengthen DSA concepts through consistent
 | [0179-largest-number](https://github.com/adarshsingh28604/DSA/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/adarshsingh28604/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/adarshsingh28604/DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/adarshsingh28604/DSA/tree/master/0229-majority-element-ii) |
 | [0295-find-median-from-data-stream](https://github.com/adarshsingh28604/DSA/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/adarshsingh28604/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0368-largest-divisible-subset](https://github.com/adarshsingh28604/DSA/tree/master/0368-largest-divisible-subset) |
@@ -461,6 +463,7 @@ To improve problem-solving skills and strengthen DSA concepts through consistent
 | [0149-max-points-on-a-line](https://github.com/adarshsingh28604/DSA/tree/master/0149-max-points-on-a-line) |
 | [0217-contains-duplicate](https://github.com/adarshsingh28604/DSA/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/adarshsingh28604/DSA/tree/master/0219-contains-duplicate-ii) |
+| [0229-majority-element-ii](https://github.com/adarshsingh28604/DSA/tree/master/0229-majority-element-ii) |
 | [0290-word-pattern](https://github.com/adarshsingh28604/DSA/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/adarshsingh28604/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/adarshsingh28604/DSA/tree/master/0383-ransom-note) |
@@ -598,6 +601,7 @@ To improve problem-solving skills and strengthen DSA concepts through consistent
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/adarshsingh28604/DSA/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/adarshsingh28604/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/adarshsingh28604/DSA/tree/master/0383-ransom-note) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/adarshsingh28604/DSA/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
@@ -982,4 +986,8 @@ To improve problem-solving skills and strengthen DSA concepts through consistent
 |  |
 | ------- |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/adarshsingh28604/DSA/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/adarshsingh28604/DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
